@@ -5,6 +5,23 @@ This repository is built for the paper Joint Optimization of Merge Parameters an
 ## Overview
 In this study, we show that considering the relationship between merge parameters and quantization bit widths enables the construction of compact yet high-performance merged models. We propose a joint optimization method for merge parameters and quantization bit widths, allowing their interaction to be explicitly considered during optimization. We formulate the problem as both constrained optimization and multi-objective optimization, and evaluate the proposed method using BERT and Mistral models. Experimental results show that our method achieves better performance than the sequential optimization approach that first optimizes the merge parameters and then optimizes the quantization bit widths.
 
+## External Resources
+
+Some large experimental artifacts are not included in this repository because they exceed GitHub's file size limits.
+
+The following files are available on Zenodo:
+
+| File | Description |
+|---|---|
+| `FT_Model.zip` | Fine-tuned models used in the experiments |
+
+### Download
+
+- DOI: https://doi.org/10.5281/zenodo.20199447
+
+After downloading, place the archive under `BERT/` and extract it before running the experiments.
+
+
 ## Repository Structure
 ```text
 ├── BERT
