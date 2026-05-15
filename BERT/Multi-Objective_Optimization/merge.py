@@ -2,7 +2,6 @@ import argparse
 import datetime
 import os
 
-# 以下のエラーが出るのでnumpyをimport
 # Error: mkl-service + Intel(R) MKL: MKL_THREADING_LAYER=INTEL is incompatible with libgomp-a34b3233.so.1 library.  # noqa: E501
 #     Try to import numpy first or set the threading layer accordingly. Set MKL_SERVICE_FORCE_INTEL to force it.  # noqa: E501
 import numpy  # noqa: F401
