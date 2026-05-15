@@ -7,7 +7,7 @@ In this study, we show that considering the relationship between merge parameter
 
 ## External Resources
 
-Some large experimental artifacts are not included in this repository because they exceed GitHub's file size limits.
+Some large experimental artifacts are distributed separately via Zenodo.
 
 The following files are available on Zenodo:
 
@@ -17,9 +17,9 @@ The following files are available on Zenodo:
 
 ### Download
 
-- DOI: https://doi.org/10.5281/zenodo.20199447
+- Zenodo DOI: [10.5281/zenodo.20199447](https://doi.org/10.5281/zenodo.20199447)
 
-After downloading, place the archive under `BERT/` and extract it before running the experiments.
+After downloading, place `FT_Model.zip` in the `BERT/` directory and extract it before running the experiments.
 
 
 ## Repository Structure
